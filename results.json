@@ -1,0 +1,92 @@
+[
+  {
+    "time": "2026-05-17T09:04:42.809Z",
+    "guess": 2,
+    "coin": 1,
+    "win": false
+  },
+  {
+    "time": "2026-05-17T09:04:44.808Z",
+    "guess": 1,
+    "coin": 2,
+    "win": false
+  },
+  {
+    "time": "2026-05-17T09:04:47.017Z",
+    "guess": 2,
+    "coin": 2,
+    "win": true
+  },
+  {
+    "time": "2026-05-17T09:04:48.650Z",
+    "guess": 2,
+    "coin": 2,
+    "win": true
+  },
+  {
+    "time": "2026-05-17T09:04:49.519Z",
+    "guess": 2,
+    "coin": 2,
+    "win": true
+  },
+  {
+    "time": "2026-05-17T09:04:50.183Z",
+    "guess": 2,
+    "coin": 2,
+    "win": true
+  },
+  {
+    "time": "2026-05-17T09:04:50.804Z",
+    "guess": 2,
+    "coin": 2,
+    "win": true
+  },
+  {
+    "time": "2026-05-17T09:04:51.413Z",
+    "guess": 2,
+    "coin": 1,
+    "win": false
+  },
+  {
+    "time": "2026-05-17T09:04:52.186Z",
+    "guess": 2,
+    "coin": 2,
+    "win": true
+  },
+  {
+    "time": "2026-05-17T09:04:52.705Z",
+    "guess": 2,
+    "coin": 2,
+    "win": true
+  },
+  {
+    "time": "2026-05-17T09:04:53.176Z",
+    "guess": 2,
+    "coin": 2,
+    "win": true
+  },
+  {
+    "time": "2026-05-17T09:04:53.613Z",
+    "guess": 2,
+    "coin": 2,
+    "win": true
+  },
+  {
+    "time": "2026-05-17T09:04:53.942Z",
+    "guess": 2,
+    "coin": 2,
+    "win": true
+  },
+  {
+    "time": "2026-05-17T09:04:54.169Z",
+    "guess": 2,
+    "coin": 1,
+    "win": false
+  },
+  {
+    "time": "2026-05-17T09:04:54.368Z",
+    "guess": 2,
+    "coin": 2,
+    "win": true
+  }
+]
